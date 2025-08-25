@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "O Príncipe Cruel",
+    "preco": 39.80,
+    "imagem": "principe_cruel.jpg",
+    "descricao": "Fantasia sombria com intrigas e romance."
+  },
+  {
+    "nome": "Quarta Asa",
+    "preco": 60.37,
+    "imagem": "quarta_asa.jpg",
+    "descricao": "Um romance de fantasia com elementos de ação."
+  },
+  {
+    "nome": "Assistente do Vilão",
+    "preco": 49.90,
+    "imagem": "assistente_do_vilao.jpg",
+    "descricao": "Fantasia divertida com humor, reviravoltas e a jornada inesperada do assistente do vilão."
+  }
+]
